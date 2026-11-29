@@ -6,4 +6,4 @@
 * Creates digital environments
 * Likes 3D sculpting
 * Proud owner of rollerskates
-* #1 Bubble O' Bill consumer
+* #1 Bubble O' Bill consumer (As in I am the best at consuming Bubble O' Bills, not that I have consumed the most)
